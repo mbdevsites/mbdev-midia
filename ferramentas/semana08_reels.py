@@ -111,13 +111,13 @@ def reelS8h():
             f'<div style="margin:auto 22px 34px;background:{BOR};color:#fff;font-family:Outfit;font-weight:700;font-size:28px;text-align:center;border-radius:999px;padding:24px">Agendar consulta</div></div>')
     phone_=(f'<div class="abs" style="left:290px;top:640px;width:500px;height:1000px;{A(("rise",.8,7.1))}"><div class="phone" style="width:100%;height:100%;background:#1A1D24;box-shadow:0 40px 90px rgba(0,0,0,.35),0 0 0 3px #2A2E38"><div class="screen">{screen}</div></div></div>')
     lab=f'<div class="abs" style="left:90px;right:90px;top:300px">'+R(7.1,f'<div style="{H(84)}">Abre o site e encontra {ACC("tudo:")}</div>')+'</div>'
-    chips=chip("Especialidades","right:40px;top:1030px",8.2)+chip("Depoimentos de pacientes","left:40px;top:1300px",9.4)+chip("Agendar consulta em um toque","left:180px;top:1690px",10.6)
+    chips=chip("Especialidades","right:40px;top:1030px",8.2)+chip("Presencial ou online","left:40px;top:1300px",9.4)+chip("Agendar consulta em um toque","left:180px;top:1690px",10.6)
     body+=scene(7.0,12.6,lab+phone_+chips)
     css+="@keyframes twinkle{{0%,100%{{transform:scale(1);opacity:1}}50%{{transform:scale(.55);opacity:.55}}}}@keyframes grow{{from{{opacity:0;transform:scale(.85)}}to{{opacity:1;transform:scale(1)}}}}"
     STAR=lambda w:f'<svg width="{w}" height="{w}" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z" fill="#E9DCD8"/></svg>'
     stars="".join(f'<div class="abs" style="left:{x}px;top:{y}px;{A(("pop",.45,t))}"><div style="animation:twinkle 1.1s ease-in-out {t+.5}s infinite">{STAR(w)}</div></div>' for x,y,w,t in ((120,520,70,13.3),(860,470,90,13.6),(930,1180,56,13.9),(110,1290,48,14.2),(640,1420,64,14.4),(470,380,40,14.0)))
     big=f'<div class="abs" style="left:0;right:0;top:420px;text-align:center;font-family:Outfit;font-weight:700;font-size:400px;letter-spacing:-12px;line-height:1;color:transparent;-webkit-text-stroke:3px rgba(233,220,216,.35);animation:grow 1.4s cubic-bezier(.2,.8,.2,1) 12.9s both">2027</div>'
-    body+=f'<div class="abs" style="inset:0;background:{BOR};{A(("wipe",.6,12.7),("fadeout",.3,15.6))}">'+big+stars+'<div class="abs" style="left:90px;right:90px;top:820px;text-align:center">'+R(13.1,f'<div style="{H(110)}">Seus pacientes vão começar 2027 com {ACC("tudo.")}</div>')+'</div></div>'
+    body+=f'<div class="abs" style="inset:0;background:{BOR};{A(("wipe",.6,12.7),("fadeout",.3,15.6))}">'+big+stars+'<div class="abs" style="left:90px;right:90px;top:820px;text-align:center">'+R(13.1,f'<div style="{H(110)}">Seus pacientes vão começar o ano com {ACC("tudo.")}</div>')+'</div></div>'
     body+=endcard(15.7,'Vamos fazer o seu site para você começar com <span class="acc" style="color:#E9DCD8">tudo</span> também?',"Comente JANEIRO · a gente te responde")
     return page(body,css),18.7
 
