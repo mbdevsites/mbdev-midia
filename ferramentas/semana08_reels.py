@@ -83,7 +83,7 @@ def reelS8g():
 
 def reelS8h():
     """Ideia do usuário em 03/12 (data a definir): começo de 2027, gente querendo mudar de hábitos pesquisa nutricionista (academia e pilates citados na abertura) no Google; o site com informações e chamada abre portas."""
-    css=f".stage{{background:{PRE}}}@keyframes type{{from{{width:0}}to{{width:600px}}}}@keyframes caret{{50%{{opacity:0}}}}"
+    css=f".stage{{background:{PRE}}}@keyframes type{{from{{width:0}}to{{width:575px}}}}@keyframes caret{{50%{{opacity:0}}}}"
     body=tag("SIMULAÇÃO · JANEIRO DE 2027",BEG)
     cal=(f'<div style="width:250px;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.45);{A(("pop",.6,.1))}">'
          f'<div style="background:{BOR};color:#fff;font-family:Outfit;font-weight:600;font-size:28px;letter-spacing:6px;text-align:center;padding:16px 0">JANEIRO</div>'
@@ -102,7 +102,7 @@ def reelS8h():
                 f'<div><div style="font-family:Outfit;font-weight:700;font-size:44px;color:{nm}">{name}</div><div style="font-family:Inter;font-size:32px;color:{fg};margin-top:6px">{line}</div></div>{chipx}</div>')
     body+=scene(3.3,7.0,f'<div class="abs" style="left:70px;right:70px;top:380px;display:flex;flex-direction:column;gap:34px">'
         +R(3.4,f'<div style="{H(92)};padding:0 20px">Ela pesquisa. E {ACC("compara.")}</div>')+bar
-        +res(5.3,"Consultório A","Nutricionista · 4,8 ★")+res(5.6,"Clínica B","Nutricionista · 4,9 ★")+res(5.9,"Clara Mendes","Nutricionista · 4,9 ★",True)+'</div>')
+        +res(5.3,"Clara Mendes","Nutricionista · 4,9 ★",True)+res(5.6,"Consultório A","Nutricionista · 4,8 ★")+res(5.9,"Clínica B","Nutricionista · 4,9 ★")+'</div>')
     li=lambda x:f'<div style="display:flex;gap:14px;align-items:center;font-family:Inter;font-size:24px;color:#3A3C44;padding:16px 0;border-bottom:2px solid {LN}"><span style="width:12px;height:12px;border-radius:6px;background:{BOR};flex:none"></span>{x}</div>'
     screen=(f'<div style="background:{BEC};height:100%;display:flex;flex-direction:column">'
             f'<div style="display:flex;justify-content:space-between;align-items:center;padding:30px 28px 18px"><div style="font-family:Outfit;font-weight:700;font-size:26px;color:{BOR}">Clara Mendes · Nutri</div><div style="width:34px;height:4px;background:{PRE};box-shadow:0 10px 0 {PRE},0 -10px 0 {PRE}"></div></div>'
