@@ -74,8 +74,8 @@ def reelS8g():
                 f'<div style="flex:none;width:120px;height:120px;border-radius:30px;background:{BOR};display:flex;align-items:center;justify-content:center">{ic}</div>'
                 f'<div><div style="font-family:Outfit;font-weight:700;font-size:58px;letter-spacing:-1.5px;color:{FG};line-height:1.05">{title}</div>'
                 f'<div style="font-family:Inter;font-size:36px;color:#5A5C66;margin-top:10px">{sub}</div></div></div>')
-    body+=scene(7.9,12.6,f'<div class="abs" style="left:90px;right:90px;top:480px;display:flex;flex-direction:column;gap:56px">'
-        +R(8.0,f'<div style="{H(110,FG)}">Mas você não faz {ACC("sozinho.",BOR)}</div>')
+    body+=scene(7.9,12.6,f'<div class="abs" style="left:90px;right:90px;top:420px;display:flex;flex-direction:column;gap:56px">'
+        +R(8.0,f'<div style="{H(92,FG)}">Se precisar, te damos todo o {ACC("suporte",BOR)} na hora da compra.</div>')
         +opt(9.0,PH,"Ligação rápida","Eu te guio clique a clique")+R(10.6,'<div style="font-family:Outfit;font-weight:600;font-size:40px;color:#5A5C66;text-align:center">ou</div>')
         +opt(10.9,PL,"Vídeo passo a passo","Para você fazer no seu tempo")+'</div>')
     body+=endcard(12.7,'O seu site começa no seu <span class="acc" style="color:#E9DCD8">nome.</span>',"Comente DOMÍNIO · a gente te ajuda")
