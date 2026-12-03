@@ -63,3 +63,12 @@ item("S8e3","Sex · slide 3",None,"3/6","02 · CELULAR",f"O WhatsApp está {A_('
 item("S8e4","Sex · slide 4",None,"4/6","03 · GOOGLE",f"O título da página diz só “{A_('Home','white')}”.","Nome do negócio e o que ele faz. É esse texto que aparece em destaque no resultado da busca.")
 item("S8e5","Sex · slide 5",None,"5/6","04 · CONTATO",f"O formulário não {A_('avisa','white')} que chegou.","Mensagem de confirmação na tela e aviso no seu e-mail. Assim nenhum pedido fica sem resposta.")
 cta("S8e6","Sex · slide 6","bordo",T,"6/6",f"Quer a análise do seu {A_('site?','bordo')}","Mande o link pelo WhatsApp e receba de graça de 3 a 5 melhorias como essas. Ainda não tem site? A gente analisa como você aparece hoje na busca.","Link na bio · WhatsApp")
+
+# QUARTA (troca pedida pelo usuário em 03/12) · Quem paga o domínio? Domínio e hospedagem
+T="COMO FUNCIONA"
+cover("S8f1","Qua · domínio · slide 1","bordo",T,"1/6",f"Quem paga o domínio do seu site? {A_('Você.','bordo')} E isso é bom.","Domínio, hospedagem e o que fica no seu nome, sem letra miúda.")
+numbered("S8f2","Qua · domínio · slide 2","white",T,"2/6","01",f"O endereço é {A_('seu.','white')}","O domínio (o seunegocio.com.br) é registrado no seu nome, com o seu CPF ou CNPJ. Se um dia você mudar de agência, ele continua com você.")
+numbered("S8f3","Qua · domínio · slide 3","white",T,"3/6","02",f"Você paga o {A_('registro.','white')}","A compra é feita por você, direto no site de registro, e a renovação também fica com você. Sem intermediário e sem surpresa no orçamento.")
+numbered("S8f4","Qua · domínio · slide 4","white",T,"4/6","03",f"E a {A_('hospedagem?','white')}","É o espaço onde o site fica guardado e funcionando. Você pode hospedar com a MBDev ou ter a sua própria: nesse caso, você contrata e paga à parte.")
+numbered("S8f5","Qua · domínio · slide 5","white",T,"5/6","04",f"Você não faz {A_('sozinho.','white')}","A gente te manda um vídeo com o passo a passo da compra ou faz uma ligação rápida guiando você, clique a clique.")
+cta("S8f6","Qua · domínio · slide 6","bordo",T,"6/6",f"Transparência desde o {A_('orçamento.','bordo')}","Ficou com dúvida sobre o que entra no seu orçamento? Comente DOMÍNIO que a gente te explica.","Comente DOMÍNIO")
