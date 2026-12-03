@@ -78,7 +78,7 @@ def reelS8g():
         +R(8.0,f'<div style="{H(92,FG)}">Se precisar, te damos todo o {ACC("suporte",BOR)} na hora da compra.</div>')
         +opt(9.0,PH,"Ligação rápida","Eu te guio clique a clique")+R(10.6,'<div style="font-family:Outfit;font-weight:600;font-size:40px;color:#5A5C66;text-align:center">ou</div>')
         +opt(10.9,PL,"Vídeo passo a passo","Para você fazer no seu tempo")+'</div>')
-    body+=endcard(12.7,'O seu site começa no seu <span class="acc" style="color:#E9DCD8">nome.</span>',"Comente DOMÍNIO · a gente te ajuda")
+    body+=endcard(12.7,'Ficou com alguma dúvida? A gente te <span class="acc" style="color:#E9DCD8">explica.</span>',"Comente DOMÍNIO · link na bio")
     return page(body,css),15.7
 
 async def main(which):
