@@ -52,6 +52,35 @@ def reelS8d():
     body+=endcard(t,'Todo site começa por uma boa <span class="acc" style="color:#E9DCD8">conversa.</span>',"Quer conversar? Link na bio")
     return page(body,css),t+3.0
 
+def reelS8g():
+    """Quarta 09/12 (pedido do usuário em 03/12): quem compra o domínio e a hospedagem é o cliente; a MBDev ajuda por ligação ou vídeo."""
+    css=f".stage{{background:{BEC}}}@keyframes stamp{{0%{{opacity:0;transform:rotate(-8deg) scale(1.6)}}70%{{opacity:1;transform:rotate(-8deg) scale(.95)}}100%{{opacity:1;transform:rotate(-8deg) scale(1)}}}}"
+    FG=PRE; PS="font-family:Inter;font-size:42px;line-height:1.4;color:#3A3C44"
+    body=tag("COMO FUNCIONA",BOR)
+    body+=scene(0,3.2,f'<div class="abs" style="left:90px;right:90px;top:600px">'+R(.1,f'<div style="{H(124,FG)}">Quem compra o domínio do seu site? {ACC("Você.",BOR)}</div>')+R(.8,"E a hospedagem também, à parte.",PS+";margin-top:44px")+'</div>')
+    def card(t,lbl,line,stamp_t):
+        return (f'<div style="position:relative;background:#fff;border:3px solid {LN};border-radius:36px;padding:44px 48px;{A(("rise",.55,t))}">'
+                f'<div class="tag" style="color:{BOR}">{lbl}</div>'
+                f'<div style="font-family:Outfit;font-weight:700;font-size:60px;letter-spacing:-1.5px;color:{FG};margin-top:18px">{line}</div>'
+                f'<div style="font-family:Inter;font-size:34px;color:#5A5C66;margin-top:10px">Pagamento direto, sem intermediário</div>'
+                f'<div style="position:absolute;right:36px;top:-34px;background:{BOR};color:#fff;font-family:Outfit;font-weight:700;font-size:32px;letter-spacing:2px;padding:16px 28px;border-radius:14px;box-shadow:0 12px 30px rgba(109,18,32,.3);{A(("stamp",.45,stamp_t))}">NO SEU NOME</div></div>')
+    body+=scene(3.2,7.8,f'<div class="abs" style="left:90px;right:90px;top:400px;display:flex;flex-direction:column;gap:70px">'
+        +R(3.3,f'<div style="{H(96,FG)}">Você compra. Fica {ACC("tudo",BOR)} no seu nome.</div>')
+        +card(4.2,"DOMÍNIO","Comprado por você",5.0)+card(5.4,"HOSPEDAGEM","Contratada por você, à parte",6.2)+'</div>')
+    PH='<svg width="64" height="64" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>'
+    PL='<svg width="64" height="64" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>'
+    def opt(t,ic,title,sub):
+        return (f'<div style="display:flex;gap:36px;align-items:center;background:#fff;border:3px solid {LN};border-radius:36px;padding:40px 44px;{A(("pop",.5,t))}">'
+                f'<div style="flex:none;width:120px;height:120px;border-radius:30px;background:{BOR};display:flex;align-items:center;justify-content:center">{ic}</div>'
+                f'<div><div style="font-family:Outfit;font-weight:700;font-size:58px;letter-spacing:-1.5px;color:{FG};line-height:1.05">{title}</div>'
+                f'<div style="font-family:Inter;font-size:36px;color:#5A5C66;margin-top:10px">{sub}</div></div></div>')
+    body+=scene(7.9,12.6,f'<div class="abs" style="left:90px;right:90px;top:480px;display:flex;flex-direction:column;gap:56px">'
+        +R(8.0,f'<div style="{H(110,FG)}">Mas você não faz {ACC("sozinho.",BOR)}</div>')
+        +opt(9.0,PH,"Ligação rápida","Eu te guio clique a clique")+R(10.6,'<div style="font-family:Outfit;font-weight:600;font-size:40px;color:#5A5C66;text-align:center">ou</div>')
+        +opt(10.9,PL,"Vídeo passo a passo","Para você fazer no seu tempo")+'</div>')
+    body+=endcard(12.7,'O seu site começa no seu <span class="acc" style="color:#E9DCD8">nome.</span>',"Comente DOMÍNIO · a gente te ajuda")
+    return page(body,css),15.7
+
 async def main(which):
     for name in which:
         html,dur=globals()["reel"+name]()
