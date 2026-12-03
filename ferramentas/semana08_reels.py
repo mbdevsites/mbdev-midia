@@ -82,13 +82,13 @@ def reelS8g():
     return page(body,css),15.7
 
 def reelS8h():
-    """Ideia do usuário em 03/12 (data a definir): começo de 2027, gente querendo mudar de hábitos pesquisa pilates/academia/nutricionista no Google; o site com informações e chamada abre portas."""
-    css=f".stage{{background:{PRE}}}@keyframes type{{from{{width:0}}to{{width:480px}}}}@keyframes caret{{50%{{opacity:0}}}}"
+    """Ideia do usuário em 03/12 (data a definir): começo de 2027, gente querendo mudar de hábitos pesquisa nutricionista (academia e pilates citados na abertura) no Google; o site com informações e chamada abre portas."""
+    css=f".stage{{background:{PRE}}}@keyframes type{{from{{width:0}}to{{width:600px}}}}@keyframes caret{{50%{{opacity:0}}}}"
     body=tag("SIMULAÇÃO · JANEIRO DE 2027",BEG)
-    body+=scene(0,3.3,f'<div class="abs" style="left:90px;right:90px;top:560px">'+R(.1,f'<div style="{H(124)}">2 de janeiro. “Este ano eu {ACC("começo.")}”</div>')+R(.9,"Pilates, academia, nutricionista: a mudança começa com uma busca no Google.",P+";margin-top:44px")+'</div>')
+    body+=scene(0,3.3,f'<div class="abs" style="left:90px;right:90px;top:560px">'+R(.1,f'<div style="{H(124)}">2 de janeiro. “Este ano eu {ACC("começo.")}”</div>')+R(.9,"Nutricionista, academia, pilates: a mudança começa com uma busca no Google.",P+";margin-top:44px")+'</div>')
     bar=(f'<div style="display:flex;align-items:center;gap:24px;background:#fff;border-radius:999px;padding:30px 40px;{A(("pop",.5,3.5))}">'
          f'<svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#5A5C66" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="#5A5C66" stroke-width="2.4" stroke-linecap="round"/></svg>'
-         f'<div style="font-family:Inter;font-size:46px;color:{PRE};white-space:nowrap;overflow:hidden;width:0;animation:type 1.3s steps(20) 3.9s forwards">pilates perto de mim</div>'
+         f'<div style="font-family:Inter;font-size:46px;color:{PRE};white-space:nowrap;overflow:hidden;width:0;animation:type 1.3s steps(26) 3.9s forwards">nutricionista perto de mim</div>'
          f'<div style="width:4px;height:52px;background:{BOR};animation:caret .5s step-end 3.6s 6"></div></div>')
     def res(t,name,line,hi=False):
         bg="#fff" if hi else "#1A1D24"; fg=PRE if hi else "#C9C3C6"; nm=BOR if hi else "#fff"
@@ -97,18 +97,18 @@ def reelS8h():
                 f'<div><div style="font-family:Outfit;font-weight:700;font-size:44px;color:{nm}">{name}</div><div style="font-family:Inter;font-size:32px;color:{fg};margin-top:6px">{line}</div></div>{chipx}</div>')
     body+=scene(3.3,7.0,f'<div class="abs" style="left:70px;right:70px;top:380px;display:flex;flex-direction:column;gap:34px">'
         +R(3.4,f'<div style="{H(92)};padding:0 20px">Ela pesquisa. E {ACC("compara.")}</div>')+bar
-        +res(5.3,"Studio A","Pilates · 4,8 ★")+res(5.6,"Studio B","Pilates · 4,9 ★")+res(5.9,"Studio Movimento","Pilates · 4,9 ★",True)+'</div>')
+        +res(5.3,"Consultório A","Nutricionista · 4,8 ★")+res(5.6,"Clínica B","Nutricionista · 4,9 ★")+res(5.9,"Clara Mendes","Nutricionista · 4,9 ★",True)+'</div>')
     li=lambda x:f'<div style="display:flex;gap:14px;align-items:center;font-family:Inter;font-size:24px;color:#3A3C44;padding:16px 0;border-bottom:2px solid {LN}"><span style="width:12px;height:12px;border-radius:6px;background:{BOR};flex:none"></span>{x}</div>'
     screen=(f'<div style="background:{BEC};height:100%;display:flex;flex-direction:column">'
-            f'<div style="display:flex;justify-content:space-between;align-items:center;padding:30px 28px 18px"><div style="font-family:Outfit;font-weight:700;font-size:26px;color:{BOR}">Studio Movimento</div><div style="width:34px;height:4px;background:{PRE};box-shadow:0 10px 0 {PRE},0 -10px 0 {PRE}"></div></div>'
-            f'<div style="margin:6px 18px;height:260px;border-radius:24px;background:linear-gradient(160deg,#C9A79F,#8E6F69 60%,{BOR});display:flex;align-items:flex-end;padding:24px"><div style="font-family:Outfit;font-weight:700;font-size:44px;line-height:1.02;color:#fff;letter-spacing:-1px">Comece 2027 em movimento.</div></div>'
-            f'<div style="padding:18px 28px 0">{li("Pilates solo e aparelhos")}{li("Turmas de manhã e à noite")}{li("Planos mensal e trimestral")}{li("Endereço e estacionamento")}</div>'
-            f'<div style="margin:auto 22px 34px;background:{BOR};color:#fff;font-family:Outfit;font-weight:700;font-size:28px;text-align:center;border-radius:999px;padding:24px">Agendar aula experimental</div></div>')
+            f'<div style="display:flex;justify-content:space-between;align-items:center;padding:30px 28px 18px"><div style="font-family:Outfit;font-weight:700;font-size:26px;color:{BOR}">Clara Mendes · Nutri</div><div style="width:34px;height:4px;background:{PRE};box-shadow:0 10px 0 {PRE},0 -10px 0 {PRE}"></div></div>'
+            f'<div style="margin:6px 18px;height:260px;border-radius:24px;background:linear-gradient(160deg,#C9A79F,#8E6F69 60%,{BOR});display:flex;align-items:flex-end;padding:24px"><div style="font-family:Outfit;font-weight:700;font-size:44px;line-height:1.02;color:#fff;letter-spacing:-1px">Comece 2027 cuidando de você.</div></div>'
+            f'<div style="padding:18px 28px 0">{li("Reeducação alimentar")}{li("Consulta presencial e online")}{li("Como funciona a primeira consulta")}{li("Endereço e horários")}</div>'
+            f'<div style="margin:auto 22px 34px;background:{BOR};color:#fff;font-family:Outfit;font-weight:700;font-size:28px;text-align:center;border-radius:999px;padding:24px">Agendar consulta</div></div>')
     phone_=(f'<div class="abs" style="left:290px;top:640px;width:500px;height:1000px;{A(("rise",.8,7.1))}"><div class="phone" style="width:100%;height:100%;background:#1A1D24;box-shadow:0 40px 90px rgba(0,0,0,.35),0 0 0 3px #2A2E38"><div class="screen">{screen}</div></div></div>')
     lab=f'<div class="abs" style="left:90px;right:90px;top:300px">'+R(7.1,f'<div style="{H(84)}">Abre o site e encontra {ACC("tudo:")}</div>')+'</div>'
-    chips=chip("Modalidades e horários","right:40px;top:1030px",8.2)+chip("Planos sem precisar perguntar","left:40px;top:1300px",9.4)+chip("Aula experimental em um toque","left:180px;top:1690px",10.6)
+    chips=chip("O que ela atende","right:40px;top:1030px",8.2)+chip("Presencial ou online","left:40px;top:1300px",9.4)+chip("Agendar consulta em um toque","left:180px;top:1690px",10.6)
     body+=scene(7.0,12.6,lab+phone_+chips)
-    body+=f'<div class="abs" style="inset:0;background:{BOR};{A(("wipe",.6,12.7),("fadeout",.3,15.6))}"><div class="abs" style="left:90px;right:90px;top:640px">'+R(13.1,f'<div style="{H(104)}">Antes de o mês acabar, ela já é {ACC("aluna.")}</div>')+'</div></div>'
+    body+=f'<div class="abs" style="inset:0;background:{BOR};{A(("wipe",.6,12.7),("fadeout",.3,15.6))}"><div class="abs" style="left:90px;right:90px;top:640px">'+R(13.1,f'<div style="{H(104)}">Antes de o mês acabar, ela já é {ACC("paciente.")}</div>')+'</div></div>'
     body+=endcard(15.7,'O seu site está pronto para <span class="acc" style="color:#E9DCD8">janeiro?</span>',"Comente JANEIRO · a gente te responde")
     return page(body,css),18.7
 
