@@ -85,7 +85,12 @@ def reelS8h():
     """Ideia do usuário em 03/12 (data a definir): começo de 2027, gente querendo mudar de hábitos pesquisa nutricionista (academia e pilates citados na abertura) no Google; o site com informações e chamada abre portas."""
     css=f".stage{{background:{PRE}}}@keyframes type{{from{{width:0}}to{{width:600px}}}}@keyframes caret{{50%{{opacity:0}}}}"
     body=tag("SIMULAÇÃO · JANEIRO DE 2027",BEG)
-    body+=scene(0,3.3,f'<div class="abs" style="left:90px;right:90px;top:560px">'+R(.1,f'<div style="{H(124)}">2 de janeiro. “2027 vai ser o ano da {ACC("mudança.")}”</div>')+R(.9,"Nutricionista, academia, pilates: tudo começa com uma busca no Google.",P+";margin-top:44px")+'</div>')
+    cal=(f'<div style="width:250px;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.45);{A(("pop",.6,.1))}">'
+         f'<div style="background:{BOR};color:#fff;font-family:Outfit;font-weight:600;font-size:28px;letter-spacing:6px;text-align:center;padding:16px 0">JANEIRO</div>'
+         f'<div style="font-family:Outfit;font-weight:700;font-size:150px;line-height:1;color:{PRE};text-align:center;padding:18px 0 24px">2</div></div>')
+    quote=(f'<div style="position:relative;margin-top:60px;{A(("rise",.8,.6))}">'
+           f'<div style="position:relative;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-variation-settings:\'opsz\' 9;font-size:96px;line-height:1.12;color:#fff;letter-spacing:-1px">“2027 vai ser o ano da <span style="color:{BEG}">mudança.</span>”</div></div>')
+    body+=scene(0,3.3,f'<div class="abs" style="left:90px;right:90px;top:480px">'+cal+quote+R(1.2,"Nutricionista, academia, pilates: tudo começa com uma busca no Google.",P+";margin-top:50px")+'</div>')
     bar=(f'<div style="display:flex;align-items:center;gap:24px;background:#fff;border-radius:999px;padding:30px 40px;{A(("pop",.5,3.5))}">'
          f'<svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#5A5C66" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="#5A5C66" stroke-width="2.4" stroke-linecap="round"/></svg>'
          f'<div style="font-family:Inter;font-size:46px;color:{PRE};white-space:nowrap;overflow:hidden;width:0;animation:type 1.3s steps(26) 3.9s forwards">nutricionista perto de mim</div>'
@@ -102,13 +107,17 @@ def reelS8h():
     screen=(f'<div style="background:{BEC};height:100%;display:flex;flex-direction:column">'
             f'<div style="display:flex;justify-content:space-between;align-items:center;padding:30px 28px 18px"><div style="font-family:Outfit;font-weight:700;font-size:26px;color:{BOR}">Clara Mendes · Nutri</div><div style="width:34px;height:4px;background:{PRE};box-shadow:0 10px 0 {PRE},0 -10px 0 {PRE}"></div></div>'
             f'<div style="margin:6px 18px;height:260px;border-radius:24px;background:linear-gradient(160deg,#C9A79F,#8E6F69 60%,{BOR});display:flex;align-items:flex-end;padding:24px"><div style="font-family:Outfit;font-weight:700;font-size:44px;line-height:1.02;color:#fff;letter-spacing:-1px">Comece 2027 cuidando de você.</div></div>'
-            f'<div style="padding:18px 28px 0">{li("Reeducação alimentar")}{li("Consulta presencial e online")}{li("Como funciona a primeira consulta")}{li("Endereço e horários")}</div>'
+            f'<div style="padding:18px 28px 0">{li("Reeducação alimentar")}{li("Depoimentos")}{li("Como funciona a primeira consulta")}{li("Endereço e horários")}</div>'
             f'<div style="margin:auto 22px 34px;background:{BOR};color:#fff;font-family:Outfit;font-weight:700;font-size:28px;text-align:center;border-radius:999px;padding:24px">Agendar consulta</div></div>')
     phone_=(f'<div class="abs" style="left:290px;top:640px;width:500px;height:1000px;{A(("rise",.8,7.1))}"><div class="phone" style="width:100%;height:100%;background:#1A1D24;box-shadow:0 40px 90px rgba(0,0,0,.35),0 0 0 3px #2A2E38"><div class="screen">{screen}</div></div></div>')
     lab=f'<div class="abs" style="left:90px;right:90px;top:300px">'+R(7.1,f'<div style="{H(84)}">Abre o site e encontra {ACC("tudo:")}</div>')+'</div>'
-    chips=chip("Especialidades","right:40px;top:1030px",8.2)+chip("Presencial ou online","left:40px;top:1300px",9.4)+chip("Agendar consulta em um toque","left:180px;top:1690px",10.6)
+    chips=chip("Especialidades","right:40px;top:1030px",8.2)+chip("Depoimentos de pacientes","left:40px;top:1300px",9.4)+chip("Agendar consulta em um toque","left:180px;top:1690px",10.6)
     body+=scene(7.0,12.6,lab+phone_+chips)
-    body+=f'<div class="abs" style="inset:0;background:{BOR};{A(("wipe",.6,12.7),("fadeout",.3,15.6))}"><div class="abs" style="left:90px;right:90px;top:640px">'+R(13.1,f'<div style="{H(110)}">Seus pacientes vão começar 2027 com {ACC("tudo.")}</div>')+'</div></div>'
+    css+="@keyframes twinkle{{0%,100%{{transform:scale(1);opacity:1}}50%{{transform:scale(.55);opacity:.55}}}}@keyframes grow{{from{{opacity:0;transform:scale(.85)}}to{{opacity:1;transform:scale(1)}}}}"
+    STAR=lambda w:f'<svg width="{w}" height="{w}" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z" fill="#E9DCD8"/></svg>'
+    stars="".join(f'<div class="abs" style="left:{x}px;top:{y}px;{A(("pop",.45,t))}"><div style="animation:twinkle 1.1s ease-in-out {t+.5}s infinite">{STAR(w)}</div></div>' for x,y,w,t in ((120,520,70,13.3),(860,470,90,13.6),(930,1180,56,13.9),(110,1290,48,14.2),(640,1420,64,14.4),(470,380,40,14.0)))
+    big=f'<div class="abs" style="left:0;right:0;top:420px;text-align:center;font-family:Outfit;font-weight:700;font-size:400px;letter-spacing:-12px;line-height:1;color:transparent;-webkit-text-stroke:3px rgba(233,220,216,.35);animation:grow 1.4s cubic-bezier(.2,.8,.2,1) 12.9s both">2027</div>'
+    body+=f'<div class="abs" style="inset:0;background:{BOR};{A(("wipe",.6,12.7),("fadeout",.3,15.6))}">'+big+stars+'<div class="abs" style="left:90px;right:90px;top:820px;text-align:center">'+R(13.1,f'<div style="{H(110)}">Seus pacientes vão começar 2027 com {ACC("tudo.")}</div>')+'</div></div>'
     body+=endcard(15.7,'Vamos fazer o seu site para você começar com <span class="acc" style="color:#E9DCD8">tudo</span> também?',"Comente JANEIRO · a gente te responde")
     return page(body,css),18.7
 
