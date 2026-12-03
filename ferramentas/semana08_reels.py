@@ -85,7 +85,7 @@ def reelS8h():
     """Ideia do usuário em 03/12 (data a definir): começo de 2027, gente querendo mudar de hábitos pesquisa nutricionista (academia e pilates citados na abertura) no Google; o site com informações e chamada abre portas."""
     css=f".stage{{background:{PRE}}}@keyframes type{{from{{width:0}}to{{width:600px}}}}@keyframes caret{{50%{{opacity:0}}}}"
     body=tag("SIMULAÇÃO · JANEIRO DE 2027",BEG)
-    body+=scene(0,3.3,f'<div class="abs" style="left:90px;right:90px;top:560px">'+R(.1,f'<div style="{H(124)}">2 de janeiro. “Este ano eu {ACC("começo.")}”</div>')+R(.9,"Nutricionista, academia, pilates: a mudança começa com uma busca no Google.",P+";margin-top:44px")+'</div>')
+    body+=scene(0,3.3,f'<div class="abs" style="left:90px;right:90px;top:560px">'+R(.1,f'<div style="{H(124)}">2 de janeiro. “2027 vai ser o ano da {ACC("mudança.")}”</div>')+R(.9,"Nutricionista, academia, pilates: tudo começa com uma busca no Google.",P+";margin-top:44px")+'</div>')
     bar=(f'<div style="display:flex;align-items:center;gap:24px;background:#fff;border-radius:999px;padding:30px 40px;{A(("pop",.5,3.5))}">'
          f'<svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#5A5C66" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="#5A5C66" stroke-width="2.4" stroke-linecap="round"/></svg>'
          f'<div style="font-family:Inter;font-size:46px;color:{PRE};white-space:nowrap;overflow:hidden;width:0;animation:type 1.3s steps(26) 3.9s forwards">nutricionista perto de mim</div>'
