@@ -106,7 +106,7 @@ def reelS8h():
             f'<div style="margin:auto 22px 34px;background:{BOR};color:#fff;font-family:Outfit;font-weight:700;font-size:28px;text-align:center;border-radius:999px;padding:24px">Agendar consulta</div></div>')
     phone_=(f'<div class="abs" style="left:290px;top:640px;width:500px;height:1000px;{A(("rise",.8,7.1))}"><div class="phone" style="width:100%;height:100%;background:#1A1D24;box-shadow:0 40px 90px rgba(0,0,0,.35),0 0 0 3px #2A2E38"><div class="screen">{screen}</div></div></div>')
     lab=f'<div class="abs" style="left:90px;right:90px;top:300px">'+R(7.1,f'<div style="{H(84)}">Abre o site e encontra {ACC("tudo:")}</div>')+'</div>'
-    chips=chip("O que ela atende","right:40px;top:1030px",8.2)+chip("Presencial ou online","left:40px;top:1300px",9.4)+chip("Agendar consulta em um toque","left:180px;top:1690px",10.6)
+    chips=chip("Especialidades","right:40px;top:1030px",8.2)+chip("Presencial ou online","left:40px;top:1300px",9.4)+chip("Agendar consulta em um toque","left:180px;top:1690px",10.6)
     body+=scene(7.0,12.6,lab+phone_+chips)
     body+=f'<div class="abs" style="inset:0;background:{BOR};{A(("wipe",.6,12.7),("fadeout",.3,15.6))}"><div class="abs" style="left:90px;right:90px;top:640px">'+R(13.1,f'<div style="{H(110)}">Seus pacientes vão começar 2027 com {ACC("tudo.")}</div>')+'</div></div>'
     body+=endcard(15.7,'Vamos fazer o seu site para você começar com <span class="acc" style="color:#E9DCD8">tudo</span> também?',"Comente JANEIRO · a gente te responde")
