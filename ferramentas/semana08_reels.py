@@ -57,16 +57,16 @@ def reelS8g():
     css=f".stage{{background:{BEC}}}@keyframes stamp{{0%{{opacity:0;transform:rotate(-8deg) scale(1.6)}}70%{{opacity:1;transform:rotate(-8deg) scale(.95)}}100%{{opacity:1;transform:rotate(-8deg) scale(1)}}}}"
     FG=PRE; PS="font-family:Inter;font-size:42px;line-height:1.4;color:#3A3C44"
     body=tag("COMO FUNCIONA",BOR)
-    body+=scene(0,3.2,f'<div class="abs" style="left:90px;right:90px;top:600px">'+R(.1,f'<div style="{H(124,FG)}">Quem compra o domínio do seu site? {ACC("Você.",BOR)}</div>')+R(.8,"E a hospedagem também, à parte.",PS+";margin-top:44px")+'</div>')
-    def card(t,lbl,line,stamp_t):
+    body+=scene(0,3.2,f'<div class="abs" style="left:90px;right:90px;top:600px">'+R(.1,f'<div style="{H(124,FG)}">Quem compra o domínio do seu site? {ACC("Você.",BOR)}</div>')+R(.8,"E, se quiser ter a sua própria hospedagem, ela também é comprada à parte.",PS+";margin-top:44px")+'</div>')
+    def card(t,lbl,line,stamp_t,sub="Pagamento direto, sem intermediário",stamp="NO SEU NOME"):
         return (f'<div style="position:relative;background:#fff;border:3px solid {LN};border-radius:36px;padding:44px 48px;{A(("rise",.55,t))}">'
                 f'<div class="tag" style="color:{BOR}">{lbl}</div>'
                 f'<div style="font-family:Outfit;font-weight:700;font-size:60px;letter-spacing:-1.5px;color:{FG};margin-top:18px">{line}</div>'
-                f'<div style="font-family:Inter;font-size:34px;color:#5A5C66;margin-top:10px">Pagamento direto, sem intermediário</div>'
-                f'<div style="position:absolute;right:36px;top:-34px;background:{BOR};color:#fff;font-family:Outfit;font-weight:700;font-size:32px;letter-spacing:2px;padding:16px 28px;border-radius:14px;box-shadow:0 12px 30px rgba(109,18,32,.3);{A(("stamp",.45,stamp_t))}">NO SEU NOME</div></div>')
+                f'<div style="font-family:Inter;font-size:34px;color:#5A5C66;margin-top:10px">{sub}</div>'
+                f'<div style="position:absolute;right:36px;top:-34px;background:{BOR};color:#fff;font-family:Outfit;font-weight:700;font-size:32px;letter-spacing:2px;padding:16px 28px;border-radius:14px;box-shadow:0 12px 30px rgba(109,18,32,.3);{A(("stamp",.45,stamp_t))}">{stamp}</div></div>')
     body+=scene(3.2,7.8,f'<div class="abs" style="left:90px;right:90px;top:400px;display:flex;flex-direction:column;gap:70px">'
-        +R(3.3,f'<div style="{H(96,FG)}">Você compra. Fica {ACC("tudo",BOR)} no seu nome.</div>')
-        +card(4.2,"DOMÍNIO","Comprado por você",5.0)+card(5.4,"HOSPEDAGEM","Contratada por você, à parte",6.2)+'</div>')
+        +R(3.3,f'<div style="{H(96,FG)}">Tudo no seu nome, e com {ACC("ajuda.",BOR)}</div>')
+        +card(4.2,"DOMÍNIO","Comprado por você",5.0)+card(5.4,"HOSPEDAGEM PRÓPRIA","Quer a sua? Compra à parte",6.2,"E a gente analisa junto o melhor plano","OPCIONAL")+'</div>')
     PH='<svg width="64" height="64" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>'
     PL='<svg width="64" height="64" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>'
     def opt(t,ic,title,sub):
